@@ -1,92 +1,107 @@
-## Olá 👋, Sou Miguel Bebiano!  
-  
+# Olá 👋, sou Miguel Bebiano!
 
+### Desenvolvedor focado em JavaScript, Node.js, React, TypeScript e MySQL.
 
+Sou desenvolvedor com foco no ecossistema **JavaScript**, atuando no desenvolvimento de aplicações web com **Node.js, React, TypeScript e MySQL**.
 
-### Feliz por você estar aqui!  
-Sou desenvolvedor com foco no ecossistema JavaScript, atuando no desenvolvimento de aplicações web com Node.js, React, TypeScript e MySQL.
+Tenho experiência prática no desenvolvimento de **sistemas, APIs, landing pages e aplicações web**, trabalhando desde a construção de interfaces até a implementação de regras de negócio, integração com bancos de dados e estruturação do backend.
 
-Tenho experiência prática no desenvolvimento de sistemas, APIs, Landing Pages e aplicações web, trabalhando desde a construção de interfaces até a implementação de regras de negócio, integração com bancos de dados e estruturação do backend.
+Nos meus projetos, busco construir soluções **organizadas, funcionais e preparadas para evolução**. Isso envolve não apenas desenvolver funcionalidades, mas também pensar em arquitetura, organização de código, integração entre serviços, banco de dados e boas práticas de desenvolvimento.
 
-Ao longo dos meus projetos, venho trabalhando com diferentes desafios de desenvolvimento, buscando não apenas entregar funcionalidades, mas construir soluções organizadas, funcionais e preparadas para evolução. Isso me levou a aprofundar conhecimentos em arquitetura, organização de código, integração entre serviços, banco de dados e boas práticas de desenvolvimento.  
-  
+Atualmente, estou buscando minha **primeira oportunidade profissional na área de desenvolvimento**, onde possa aplicar minha experiência prática em projetos reais, assumir novos desafios e continuar evoluindo tecnicamente.
 
-<a href="https://linkedin.com/in/https://linkedin.com/in/MiguelBebiano" target="_blank">
-<img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
-</a>  
-  
+<a href="https://www.linkedin.com/in/MiguelBebiano/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
 
-<br/>  
+<br/>
 
+## ⚡ Rapidfire
 
-## Rapidfire  
-<table><tr><td valign="top" width="50%">
+- 🔭 Atualmente estou trabalhando no projeto [JaPi](https://github.com/MiguelBebiano/JaPi).
 
-- 🔭 Atualmente estou trabalhando no neste projeto [Projeto GitHub](https://github.com/MiguelBebiano/JaPi)  
-  
+- 🌱 Atualmente estou aprofundando meus conhecimentos em **Node.js, bancos de dados e TypeScript**.
 
-- 🌱 Hoje estou aprendendo Node.js, banco de dados e desenvolvendo com TypeScript.  
-  
+- 💬 Pergunte-me sobre **desenvolvimento web, JavaScript, Node.js, React e bancos de dados**.
 
-- ❓ Me pergunte qualquer coisa relacionada ao Desenvolvimento web.  
-  
+- ⚡ Curiosidade: encaro desafios com **disciplina, persistência e uma postura positiva diante dos problemas**.
 
-- ⚡ Curiosidade: Tenho a minha postura para vencer os desafios com positividade  
+<br/>
 
-
-</td><td valign="top" width="50%">
+## 🛠️ Languages and Tools
 
 <div align="center">
-<img src="https://rishavanand.github.io/static/images/greetings.gif" align="center" style="width: 100%" />
-</div>  
 
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" height="60" />
+</a>
 
-</td></tr></table>  
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" height="60" />
+</a>
 
-<br/>  
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" height="60" />
+</a>
 
+<a href="https://nodejs.org/" target="_blank">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" height="60" />
+</a>
 
-## Languages and Tools  
-<div align="center">  
-<a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="75" /></a>  
-<a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="75" /></a>  
-<a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="75" /></a>  
-<a href="https://nodejs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/nodejs-original-wordmark.svg" alt="Node.js" height="75" /></a>  
-<a href="https://www.typescriptlang.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/typescript-original.svg" alt="TypeScript" height="75" /></a>  
-<a href="https://reactjs.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/react-original-wordmark.svg" alt="React" height="75" /></a>  
-<a href="https://expressjs.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/express-original-wordmark.svg" alt="Express.js" height="75" /></a>  
-<a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="75" /></a>  
-<a href="https://www.mongodb.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/mongodb-original-wordmark.svg" alt="MongoDB" height="75" /></a>  
-<a href="https://github.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="75" /></a>  
-</div>  
+<a href="https://www.typescriptlang.org/" target="_blank">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" height="60" />
+</a>
 
-<br/>  
+<a href="https://react.dev/" target="_blank">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" height="60" />
+</a>
 
+<a href="https://www.mysql.com/" target="_blank">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" height="60" />
+</a>
 
-## Github Stats  
-<table><tr><td valign="top" width="50%">
+<a href="https://git-scm.com/" target="_blank">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" height="60" />
+</a>
 
+</div>
 
+<br/>
 
-</td><td valign="top" width="50%">
+## 📊 GitHub Stats
 
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img
+        src="https://github-stats-extended.vercel.app/api?username=MiguelBebiano&custom_title=GitHub%20Status&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented&show_icons=true&theme=github_dark"
+        width="70%"
+      />
+    </td>
 
+   <td width="50%" align="center">
+        <img
+           src="https://github-stats-extended.vercel.app/api/top-langs?username=MiguelBebiano&layout=compact&langs_count=6&card_width=450&theme=github_dark"
+          width="70%"
+        />
+    </td>
+  </tr>
+</table>
 
-</td></tr></table>  
+<br/>
 
-<br/>  
+## 👁️ Profile Views
 
-  
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=MiguelBebiano&style=flat-square&color=blue" alt="Profile views" />
+</p>
 
-<br/>  
+<br/>
 
-![Profile views counter](https://komarev.com/ghpvc/?username=rishavanand&&style=flat-square)  
-  
+---
 
-<br/>  
+<div align="center">
 
+### 🚀 Construindo soluções, evoluindo constantemente.
 
-<br />
-
-----
-<div align="center">Generated using <a href="https://profilinator.rishav.dev/" target="_blank">Github Profilinator</a></div>
+</div>
