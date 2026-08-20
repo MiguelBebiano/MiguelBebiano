@@ -1,6 +1,6 @@
 # Olá 👋, sou Miguel Bebiano!
 
-### Desenvolvedor focado em JavaScript, Node.js, React, TypeScript e MySQL.
+### Desenvolvedor em JavaScript, Node.js, React, TypeScript e MySQL.
 
 Sou desenvolvedor com foco no ecossistema **JavaScript**, atuando no desenvolvimento de aplicações web com **Node.js, React, TypeScript e MySQL**.
 
